@@ -77,18 +77,6 @@ Screenshots/
 └── system-alerts.png
 ```
 
-## Repository Structure
-
-```text
-Zabbix-Centralized-Monitoring/
-│
-├── README.md
-├── Screenshots/
-├── Configuration/
-├── Scripts/
-└── Documentation/
-```
-
 ## Author
 
 **Prince Prajapati**
